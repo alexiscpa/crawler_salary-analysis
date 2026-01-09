@@ -3,7 +3,7 @@ import codecs
 
 def convert_md_to_html():
     input_file = "analysis_report.md"
-    output_file = "analysis_report.html"
+    output_file = "index.html"
     
     try:
         with codecs.open(input_file, mode="r", encoding="utf-8") as f:
